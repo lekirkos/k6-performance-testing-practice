@@ -270,3 +270,21 @@ The JSONPlaceholder API is a fake public API for testing and prototyping. POST r
 
 The `results/` folder contains generated local output and is ignored by Git.
 
+
+## Optional HTML Report
+
+k6 can generate a local HTML report using the web dashboard export:
+
+```cmd
+set K6_WEB_DASHBOARD=true
+set K6_WEB_DASHBOARD_EXPORT=results\k6-report.html
+k6 run scripts\jsonplaceholder_load_test.js
+```
+
+Open the generated report:
+
+```cmd
+start results\k6-report.html
+```
+
+The `results/` folder is ignored by Git because it contains generated local output.
